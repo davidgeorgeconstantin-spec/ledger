@@ -1,0 +1,9 @@
+{
+  "name": "ledger",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-strip-types --test src/ledger.test.ts",
+    "start": "node --experimental-strip-types src/server.ts"
+  }
+}
